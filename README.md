@@ -63,26 +63,33 @@ We get, CF = (1.59*103*10-7) / 15.9*103
  
 **INTEGRATOR:**
   **CIRCUIT DIAGRAM**
+<img width="1370" height="1026" alt="image" src="https://github.com/user-attachments/assets/0cb0c02e-a3a6-454d-8e4f-f7a390a26b24" />
 
 
   **MODEL GRAPH:**
+<img width="1113" height="1600" alt="image" src="https://github.com/user-attachments/assets/24824305-f548-47d0-a52e-1f22d872a287" />
 
 
   **TABULATION:**
  
+<img width="1439" height="1026" alt="image" src="https://github.com/user-attachments/assets/c4f818f7-8f3d-4eaf-b7bd-2cf6837f11b8" />
 
 **MODEL CALCULATION:**
+<img width="1086" height="1448" alt="image" src="https://github.com/user-attachments/assets/28df068c-5e1b-4957-bba1-bddf651d7858" />
 
 **DIFFERENTIATOR:**
   **CIRCUIT DIAGRAM**
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/ca28ffe5-7a77-45a9-84f8-c42853a0b3e7" />
 
 
   **MODEL GRAPH:**
+<img width="1026" height="1388" alt="image" src="https://github.com/user-attachments/assets/6684d489-348f-44c1-8f7b-87913c244ca0" />
 
 
   **TABULATION:**
 
- 
+  <img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/3188107b-0ad1-4d88-ae6c-e269e366adaf" />
+
 
 **LT-SPICE Tool:PROCEDURE:**
 •	Double click on LT-Spice icon.
